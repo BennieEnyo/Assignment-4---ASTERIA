@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Asteria Hotel — Experience Luxury & Comfort</title>
+    <meta name="description" content="Discover elegance and sophistication at Asteria Hotel. Premium accommodations, world-class amenities, and exceptional service in the heart of the city." />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Header with Sticky Positioning -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#" aria-label="Asteria Hotel Home">ASTERIA</a>
+        <nav class="nav" role="navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#rooms">Rooms</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-book" href="#booking">Book Your Stay</a>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section with Full-Width Background and Overlay -->
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Experience Luxury & Comfort</h1>
+            <p>
+              Immerse yourself in elegance at Asteria Hotel. Where timeless sophistication meets modern luxury, creating unforgettable moments in the heart of the city.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#booking">Book Your Stay</a>
+              <a class="btn btn-outline" href="#rooms">Explore Rooms</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <div class="media-card">
+              <div class="media-badge">From $129/night</div>
+              <div class="media-image placeholder" role="img" aria-label="Luxury hotel room preview">
+                <img src="src/assets/bedroom-1872196_1920.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+        <svg
+          class="hero-wave"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            fill="#fff"
+            d="M0,48L60,64C120,80,240,112,360,112C480,112,600,80,720,74.7C840,69,960,89,1080,106.7C1200,124,1320,138,1380,144L1440,150L1440,0L1380,0C1320,0,1200,0,1080,0C960,0,840,0,720,0C600,0,480,0,360,0C240,0,120,0,60,0L0,0Z"
+          ></path>
+        </svg>
+      </section>
+
+      <!-- About the Hotel Section -->
+      <section id="about" class="section about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-content">
+              <h2 class="section-title">Welcome to Asteria</h2>
+              <p class="section-lead">Where every stay becomes a cherished memory</p>
+              <p>
+                Nestled in the heart of the city, Asteria Hotel offers an unparalleled blend of classic elegance and contemporary luxury. Our meticulously designed spaces provide a sanctuary for discerning travelers seeking exceptional comfort and world-class service.
+              </p>
+              <p>
+                With breathtaking views, exquisite dining, and thoughtfully curated amenities, we create experiences that transcend ordinary hospitality. Whether you're visiting for business or pleasure, our dedicated team ensures every detail of your stay exceeds expectations.
+              </p>
+              <div class="about-features">
+                <div class="feature-item">
+                  <span class="feature-number">150+</span>
+                  <span class="feature-label">Luxury Rooms</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-number">24/7</span>
+                  <span class="feature-label">Concierge Service</span>
+                </div>
+                <div class="feature-item">
+                  <span class="feature-number">5★</span>
+                  <span class="feature-label">Rated Excellence</span>
+                </div>
+              </div>
+            </div>
+            <div class="about-image">
+              <div class="image-wrapper placeholder" role="img" aria-label="Asteria Hotel exterior view">
+                <img src="src/assets/apartment-4489571_1920.jpg" alt="Asteria Hotel luxury interior">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rooms & Suites Section -->
+
+      <section id="rooms" class="section rooms">
+        <div class="container">
+          <h2 class="section-title">Rooms & Suites</h2>
+          <p class="section-lead">
+            Thoughtfully designed spaces where comfort meets sophistication
+          </p>
+          <div class="grid rooms-grid">
+            <article class="card room-card">
+              <div class="room-image placeholder" role="img" aria-label="Deluxe Room">
+                <img src="src/assets/bedroom-6778193_1920.jpg" alt="Deluxe Room with king bed and city view">
+              </div>
+              <div class="card-body">
+                <h3>Deluxe Room</h3>
+                <p class="muted">1 King Bed • City View • 35 m²</p>
+                <p class="room-description">
+                  Elegant room featuring premium bedding, marble bathroom, and stunning city panoramas.
+                </p>
+                <p class="price">$129 <span class="per">/ night</span></p>
+                <a class="btn btn-primary" href="#booking">View Details</a>
+              </div>
+            </article>
+
+            <article class="card room-card">
+              <div class="room-image placeholder" role="img" aria-label="Executive Suite">
+                <img src="src/assets/bedroom-4696556_1920.jpg" alt="Executive Suite with living area">
+              </div>
+              <div class="card-body">
+                <h3>Executive Suite</h3>
+                <p class="muted">1 King Bed • Living Area • 55 m²</p>
+                <p class="room-description">
+                  Spacious suite with separate living area, work desk, and luxury amenities for extended stays.
+                </p>
+                <p class="price">$199 <span class="per">/ night</span></p>
+                <a class="btn btn-primary" href="#booking">View Details</a>
+              </div>
+            </article>
+
+            <article class="card room-card">
+              <div class="room-image placeholder" role="img" aria-label="Panorama Suite">
+                <img src="src/assets/bed-1839183_1920.jpg" alt="Panorama Suite with panoramic windows">
+              </div>
+              <div class="card-body">
+                <h3>Panorama Suite</h3>
+                <p class="muted">2 Bedrooms • Panoramic View • 85 m²</p>
+                <p class="room-description">
+                  Our signature suite with floor-to-ceiling windows, premium kitchen, and unparalleled luxury.
+                </p>
+                <p class="price">$289 <span class="per">/ night</span></p>
+                <a class="btn btn-primary" href="#booking">View Details</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="amenities" class="section amenities">
+        <div class="container">
+          <h2 class="section-title">World-Class Amenities</h2>
+          <p class="section-lead">
+            Discover exceptional facilities designed for your comfort and convenience
+          </p>
+          <div class="grid amenities-grid">
+            <div class="amenity">
+              <div class="amenity-icon">🏊</div>
+              <h4>Indoor Pool & Spa</h4>
+              <p class="muted">Heated infinity pool with stunning views and luxury spa facilities.</p>
+            </div>
+            <div class="amenity">
+              <div class="amenity-icon">🍽️</div>
+              <h4>Fine Dining Restaurant</h4>
+              <p class="muted">
+                Award-winning cuisine crafted with locally sourced, seasonal ingredients.
+              </p>
+            </div>
+            <div class="amenity">
+              <div class="amenity-icon">💆</div>
+              <h4>Wellness & Spa</h4>
+              <p class="muted">Rejuvenating treatments, massage therapy, and holistic wellness programs.</p>
+            </div>
+            <div class="amenity">
+              <div class="amenity-icon">🏋️</div>
+              <h4>Fitness Center</h4>
+              <p class="muted">State-of-the-art equipment and personal training available 24/7.</p>
+            </div>
+            <div class="amenity">
+              <div class="amenity-icon">📶</div>
+              <h4>Free High-Speed Wi-Fi</h4>
+              <p class="muted">Complimentary ultra-fast internet throughout the entire property.</p>
+            </div>
+            <div class="amenity">
+              <div class="amenity-icon">🚗</div>
+              <h4>Valet & Airport Shuttle</h4>
+              <p class="muted">Premium valet parking and complimentary airport transfer service.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section gallery">
+        <div class="container">
+          <h2 class="section-title">Gallery</h2>
+          <p class="section-lead">A glimpse of the Asteria experience</p>
+          <div class="gallery-grid">
+            <div class="gallery-item placeholder" role="img" aria-label="Hotel lobby">
+              <img src="src/assets/furniture-3062400_1920.jpg" alt="Elegant hotel lobby interior">
+            </div>
+            <div class="gallery-item placeholder" role="img" aria-label="Luxury suite">
+              <img src="src/assets/bedroom-1872196_1920.jpg" alt="Luxury suite bedroom">
+            </div>
+            <div class="gallery-item placeholder" role="img" aria-label="Rooftop pool">
+              <img src="src/assets/bedroom-416062_640.jpg" alt="Hotel room with modern design">
+            </div>
+            <div class="gallery-item placeholder" role="img" aria-label="Restaurant dining">
+              <img src="src/assets/bedroom-5664221_640.jpg" alt="Cozy bedroom with warm lighting">
+            </div>
+            <div class="gallery-item placeholder" role="img" aria-label="Spa facilities">
+              <img src="src/assets/bedroom-6778193_1920.jpg" alt="Premium hotel room">
+            </div>
+            <div class="gallery-item placeholder" role="img" aria-label="City views">
+              <img src="src/assets/apartment-4489571_1920.jpg" alt="Hotel apartment with city views">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="testimonials" class="section testimonials">
+        <div class="container">
+          <h2 class="section-title">Guest Experiences</h2>
+          <p class="section-lead">What our guests say about their stay</p>
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-quote">
+                "An absolutely stunning hotel with impeccable service. The attention to detail is remarkable, and the staff went above and beyond to make our anniversary unforgettable."
+              </p>
+              <div class="testimonial-author">
+                <strong>Sarah Mitchell</strong>
+                <span class="author-location">New York, NY</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-quote">
+                "The perfect blend of luxury and comfort. The rooms are spacious, beautifully designed, and the amenities are world-class. Will definitely return!"
+              </p>
+              <div class="testimonial-author">
+                <strong>James Chen</strong>
+                <span class="author-location">San Francisco, CA</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-quote">
+                "From the moment we arrived, we felt like royalty. The spa is divine, the restaurant is phenomenal, and the views are breathtaking. Highly recommended!"
+              </p>
+              <div class="testimonial-author">
+                <strong>Emily Rodriguez</strong>
+                <span class="author-location">Miami, FL</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-lead">
+              We're here to help make your stay extraordinary
+            </p>
+            <p class="muted">
+              For group bookings, special requests, or any inquiries, our dedicated reservations team is available to assist you.
+            </p>
+            <ul class="info-list">
+              <li><strong>Address:</strong> 124 Harbor Street, Downtown District</li>
+              <li><strong>Phone:</strong> (555) 123-4567</li>
+              <li><strong>Email:</strong> hello@asteria.example</li>
+              <li><strong>Hours:</strong> 24/7 Front Desk Service</li>
+            </ul>
+          </div>
+
+          <div class="booking" id="booking">
+            <h3>Book Your Stay</h3>
+            <form class="booking-form" action="#" method="post">
+              <div class="form-row">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Full Name"
+                  required
+                  aria-label="Full name"
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Email Address"
+                  required
+                  aria-label="Email address"
+                />
+              </div>
+              <div class="form-row">
+                <input
+                  type="date"
+                  name="checkin"
+                  required
+                  aria-label="Check-in date"
+                />
+                <input
+                  type="date"
+                  name="checkout"
+                  required
+                  aria-label="Check-out date"
+                />
+              </div>
+              <div class="form-row">
+                <select name="room" aria-label="Room type">
+                  <option>Deluxe Room</option>
+                  <option>Executive Suite</option>
+                  <option>Panorama Suite</option>
+                </select>
+                <input
+                  type="number"
+                  name="guests"
+                  min="1"
+                  max="8"
+                  value="2"
+                  aria-label="Number of guests"
+                />
+              </div>
+              <textarea
+                name="notes"
+                rows="3"
+                placeholder="Special requests (optional)"
+                aria-label="Special requests"
+              ></textarea>
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">
+                  Request Booking
+                </button>
+                <button class="btn btn-ghost" type="reset">Reset</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="foot-logo">ASTERIA</div>
+          <p class="foot-tagline">Where luxury meets comfort</p>
+        </div>
+        <div class="footer-links">
+          <div class="links-column">
+            <h5>Quick Links</h5>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+          </div>
+          <div class="links-column">
+            <h5>Connect</h5>
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          </div>
+          <div class="links-column">
+            <h5>Legal</h5>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p class="foot-copy">© <span id="year"></span> Asteria Hotel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+      const toggle = document.querySelector(".nav-toggle");
+      const nav = document.querySelector(".nav");
+      toggle.addEventListener("click", () => {
+        nav.classList.toggle("open");
+      });
+    </script>
+  </body>
+</html>
